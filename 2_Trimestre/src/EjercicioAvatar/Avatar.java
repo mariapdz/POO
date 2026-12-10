@@ -18,6 +18,8 @@ public class Avatar extends Navy{
         this.humano = humano;
     }
 
+
+    //to string
     @Override
     public String toString() {
         return "Avatar{" +
